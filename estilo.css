@@ -52,12 +52,6 @@ nav a:hover {
     margin-right: auto;
 }
 
-.esconder {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
 h1 {
     justify-content: center;
 }
@@ -133,3 +127,23 @@ h1 i {
 }
 .hr1{ border-bottom: 1px;}
 .hr2{border-bottom: 1px;}
+.s2{
+    font-size: 30px auto;
+    justify-content: start ;
+    color: var(--suave);
+}
+h2{
+    font-size: 40px;
+}
+
+.hr3{  border: none;
+    border-top: 0.5px solid #53666a;
+    width: 100%;
+    margin: 20px auto}
+    
+    .d2{
+        
+    }
+    .s3{
+    color: var(--suave);
+}
