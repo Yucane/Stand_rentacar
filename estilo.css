@@ -182,3 +182,102 @@ h2{
     color:var(--color);
     border:1px solid var(--linha);
 }
+titulo{margin:48px 0 16px;
+    text-align:center;
+    font:500 clamp(34px,5vw,56px)/1.15 "Bodoni Moda",serif ;
+}
+
+.row .nome,
+.percurso .nome{margin:0;
+    text-align:left;
+    font:500 28px "Bodoni Moda",serif;}
+
+.row{display:flex;
+    align-items:center;
+    gap:20px;
+    padding:20px 0;
+    border-top:1px solid var(--linha);}
+.row:last-child{border-bottom:1px solid var(--linha)}
+
+.foto{width:180px;
+    height:120px;
+    background:var(--painel);
+    object-fit:cover;}
+
+.texto{flex:1}
+.tipo{margin:0;
+    color:var(--suave);}
+.lista{flex:1;margin:0;
+    color:var(--suave);
+    line-height:1.9;}
+
+.preco{text-align:right}
+.valor{margin:0;
+    font-size:34px;
+    font-family:"Bodoni Moda",serif}
+
+.ghost{background:transparent;
+    color:var(--color);
+    border:1px solid var(--linha)}
+
+.roteiro-grid{display:flex;
+    gap:40px;
+    align-items:flex-start;
+    margin-top:32px
+}
+
+.mapa{flex:none;
+    width:320px;
+    margin:0}
+.mapa img{display:block;
+    width:100%;
+    height:auto;
+    border:1px solid var(--linha)}
+.mapa figcaption{margin-top:8px;
+    color:var(--suave);
+    font-size:13px}
+
+.percursos{flex:1}
+.percurso{padding:20px 0;border-top:1px solid var(--linha)}
+.percurso:first-child{padding-top:0;border-top:0}
+
+.factos{display:flex;
+    gap:28px;
+    margin:14px 0;
+    padding:0;
+    list-style:none;
+    color:var(--suave);
+    font-size:14px}
+.factos strong{display:block;
+    color:var(--color);
+    font:500 22px "Bodoni Moda",serif}
+.paragens{margin:0 0 14px;
+    color:var(--suave);
+    font-size:14px}
+
+.rodape{margin-top:48px;
+    padding-block:24px;
+    border-top:1px solid var(--linha);
+    text-align:center;
+    color:var(--suave);
+    font-size:14px}
+.rodape p{margin:0}
+
+
+
+@media (max-width:860px){
+    .row{flex-wrap:wrap;
+        gap:12px 16px}
+    .foto{width:120px;
+        height:80px}
+    .texto{flex:1 1 calc(100% - 140px)}
+    .lista{flex:1 1 100%}
+    .preco{flex:1;text-align:left}
+
+    .roteiro-grid{flex-direction:column;gap:24px}
+    .mapa{width:100%;
+        max-width:340px;
+        margin:0 auto}
+    .factos{flex-wrap:wrap;
+        gap:16px 28px}
+}
