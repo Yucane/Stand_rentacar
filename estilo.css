@@ -4,6 +4,7 @@
     --dourado: #c9a45c;
     --suave: #9db1b4;
     --painel: #11323b;
+    --linha:rgba(232,228,217,.22);
 }
 
 body {
@@ -140,10 +141,44 @@ h2{
     border-top: 0.5px solid #53666a;
     width: 100%;
     margin: 20px auto}
-    
-    .d2{
-        
-    }
+
+
     .s3{
     color: var(--suave);
+}
+.row{display:flex;
+    align-items:center;
+    gap:20px;
+    padding:20px 0;
+    border-top:1px solid var(--linha);
+}
+.row:last-child{border-bottom:1px solid var(--linha);}
+
+.foto{width:180px;
+    height:120px;
+    background:var(--painel);
+    object-fit:cover}
+
+
+.texto{flex:1;
+}
+.row h3{margin:0;
+    font-size:28px;
+    font-family:"Bodoni Moda",serif;
+    font-weight:500;}
+.tipo{margin:0;
+    color:var(--suave);}
+.lista{flex:1;margin:0;
+    color:var(--suave);
+    line-height:1.9;}
+
+.preco{text-align:right;
+}
+.valor{margin:0;
+    font-size:34px;
+    font-family:"Bodoni Moda",serif;
+}
+.ghost{background:transparent;
+    color:var(--color);
+    border:1px solid var(--linha);
 }
