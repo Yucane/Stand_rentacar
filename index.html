@@ -1,92 +1,131 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Roteiro | Atlântico</title>
-    <meta name="description" content="Quatro estradas de Portugal para conduzir, com distância, duração, melhor época e o carro certo para cada uma.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlantico rent a car</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../css/estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+   
     <header>
-        <a class="logo" href="../index.html">Atlântico</a>
-        <nav aria-label="Principal">
-            <a href="roteiro.html">Roteiro</a>
-            <a href="frota.html">Frota</a>
-            <a href="../index.html#fatura">Fatura</a>
-            <a href="../index.html#regras">Regras</a>
+        <span class="logo">Atlântico</span>
+        <nav>
+            <a href="#roteiro">Roteiro</a>
+            <a href="#frota">Frota</a>
+            <a href="#fatura">Fatura</a>
+            <a href="#regras">Regras</a>
         </nav>
     </header>
 
-    <main>
-        <section class="wrap" id="roteiro">
-            <h1 class="titulo">Quatro estradas <br> para ler Portugal.</h1>
-            <p class="s2">Escolhe uma estrada e leva o carro certo para ela.</p>
-            <div class="roteiro-grid">
-                 <figure class="mapa">
-                    <img src="../imagens/mapa.jpg" alt="Mapa de Portugal com as principais cidades e regiões" width="320">
-       <figcaption>Mapa ilustrativo, sem escala.</figcaption>
-                </figure>
+    <div class="wrap hero" id="roteiro">
+        <div>
+            <h1>Conduzir Portugal é <i>uma maneira</i> de o ler.</h1>
+            <p class="lead">Escolhe uma estrada, vê o percurso desenhar-se no mapa e leva o carro certo para ela. Sem balcões, sem letras pequenas, com fatura à vista desde o primeiro clique.</p>
+            <a class="btn" href="https://wa.me/351927102096?text=Ol%C3%A1%2C%20gostava%20de%20pedir%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta</a>
+        </div>
+        <img class="mapa" src="img/mapa.jpg" alt="Mapa de Portugal com as principais cidades e regiões">
+    </div>
+    <hr class=" hr1 ">
+    <p class="other">Levantamento no aeroporto em 15 minutos · Quilómetros ilimitados · Segundo condutor sem custo · Caução retida, nunca cobrada · Entrega no hotel</p>
+    <hr class=" hr2 ">
 
-                <div class="percursos">
+    <section class="wrap" id="frota">
+    <h2>Seis carros, escolhidos <br> como se fossem <br> para nós.</h2>
+    <p class="s2">Sem «ou similar» vago: dizemos-te o carro e o que ele faz bem.</p>
+    <div class="row">
+        <img class="foto"   src="img/urbano.png" alt="">
+        <div class="texto">
+            <h3>Urbano</h3>
+            <p class="tipo">Compacto de cidade</p>
+        </div>
+        <p class="lista">5 lugares · 5,0 L/100 km <br> Estaciona nas ruas de Alfama <br> Conta ao cêntimo</p>
+        <div class="preco">
+            <p class="valor">34 €</p>
+            <p class="tipo">por dia, IVA incluído</p>
+        </div>
+        <a class="btn ghost" href="#fatura">Calcular</a>
+    </div>
 
-                <article class="percurso" id="costa-vicentina">
-                    <h2 class="nome">Costa Vicentina</h2>
-                    <p>Falésias, vento e vilas de pescadores. Do cais de Sines ao fim do mundo em Sagres.</p>
-                    <ul class="factos">
-                        <li><strong>330 km</strong> distância</li>
-                        <li><strong>5 h 30</strong> ao volante</li>
-                        <li><strong>maio a outubro</strong> melhor época</li>
-                    </ul>
-                    <p class="paragens">Paragens: Lisboa → Sines → Sagres → Lagos</p>
-                    <a class="btn ghost" href="frota.html#cabrio">Ver o Cabrio</a>
-                </article>
+    <div class="row">
+      <img class="foto"  src="img/executivo.png" alt="">
+        <div class="texto">
+            <h3>Executivo</h3>
+            <p class="tipo">Berlina de representação</p>
+        </div>
+        <p class="lista">Bancos em pele, 4 portas <br> Ideal para o Douro <br> Muito silencioso a 120 km/h</p>
+        <div class="preco">
+            <p class="valor">89 €</p>
+            <p class="tipo">por dia, IVA incluído</p>
+        </div>
+        <a class="btn ghost" href="#fatura">Calcular</a>
+    </div>
 
-                <article class="percurso" id="vale-do-douro">
-                    <h2 class="nome">Vale do Douro</h2>
-                    <p>Socalcos, quintas e curvas largas ao longo do rio. A vindima em setembro é a melhor altura.</p>
-                    <ul class="factos">
-                        <li><strong>160 km</strong> distância</li>
-                        <li><strong>3 h</strong> ao volante</li>
-                        <li><strong>setembro e outubro</strong> melhor época</li>
-                    </ul>
-                    <p class="paragens">Paragens: Porto → Amarante → Peso da Régua → Pocinho</p>
-                    <a class="btn ghost" href="frota.html#executivo">Ver o Executivo</a>
-                </article>
+    <div class="row">
+        <img class="foto"  src="img/eletrico.png" alt="">
+        <div class="texto">
+            <h3>Elétrico</h3>
+            <p class="tipo">Grand tourer 100% elétrico</p>
+        </div>
+        <p class="lista">Autonomia real de 450 km <br> Carrega 80% em 30 min <br> Sai de Lisboa com a bateria cheia</p>
+        <div class="preco">
+            <p class="valor">112 €</p>
+            <p class="tipo">por dia, IVA incluído</p>
+        </div>
+        <a class="btn ghost" href="#fatura">Calcular</a>
+    </div>
 
-                <article class="percurso" id="planicie-alentejana">
-                    <h2 class="nome">Planície alentejana</h2>
-                    <p>Montados, aldeias caiadas e retas sem pressa. Monsaraz ao pôr do sol vale a viagem.</p>
-                    <ul class="factos">
-                        <li><strong>210 km</strong> distância</li>
-                        <li><strong>3 h 15</strong> ao volante</li>
-                        <li><strong>março a junho</strong> melhor época</li>
-                    </ul>
-                    <p class="paragens">Paragens: Lisboa → Évora → Monsaraz</p>
-                    <a class="btn ghost" href="frota.html#eletrico">Ver o Elétrico</a>
-                </article>
+    <div class="row">
+        <img class="foto"  src="img/panoramico.png" alt="">
+        <div class="texto">
+            <h3>Panorâmico</h3>
+            <p class="tipo">SUV de tração integral</p>
+        </div>
+        <p class="lista">Tecto de vidro <br> Estradas de serra sem esforço <br> Mala de 560 L</p>
+        <div class="preco">
+            <p class="valor">96 €</p>
+            <p class="tipo">por dia, IVA incluído</p>
+        </div>
+        <a class="btn ghost" href="#fatura">Calcular</a>
+    </div>
 
-                <article class="percurso" id="serra-da-estrela">
-                    <h2 class="nome">Serra da Estrela</h2>
-                    <p>Subida lenta a planaltos glaciares e queijo de ovelha à mesa. Em dezembro pode haver neve.</p>
-                    <ul class="factos">
-                        <li><strong>170 km</strong> distância</li>
-                        <li><strong>3 h 30</strong> ao volante</li>
-                        <li><strong>todo o ano</strong> melhor época</li>
-                    </ul>
-                    <p class="paragens">Paragens: Coimbra → Seia → Covilhã</p>
-                    <a class="btn ghost" href="frota.html#panoramico">Ver o Panorâmico</a>
-                </article>
-                </div>
-            </div>
-        </section>
-    </main>
+    <div class="row">
+        <img class="foto" src="img/familia.png" alt="">
+        <div class="texto">
+            <h3>Família</h3>
+            <p class="tipo">Monovolume de 7 lugares</p>
+        </div>
+        <p class="lista">Duas cadeiras incluídas <br> Mala para seis malas <br> Espaço para toda a gente</p>
+        <div class="preco">
+            <p class="valor">78 €</p>
+            <p class="tipo">por dia, IVA incluído</p>
+        </div>
+        <a class="btn ghost" href="#fatura">Calcular</a>
+    </div>
 
-    <footer class="rodape wrap">
-        <p>Atlântico · Aluguer de automóveis em Portugal · Projecto de Tecnologias da Internet I, ISTEC</p>
-    </footer>
+    <div class="row">
+        <img class="foto"  src="img/cabrio.png" alt="">
+        <div class="texto">
+            <h3>Cabrio</h3>
+            <p class="tipo">Descapotável GT</p>
+        </div>
+        <p class="lista">Capota em 12 segundos <br> Banco aquecido e vidros de vento <br> Feito para a costa</p>
+        <div class="preco">
+            <p class="valor">149 €</p>
+            <p class="tipo">por dia, IVA incluído</p>
+        </div>
+        <a class="btn ghost" href="#fatura">Calcular</a>
+    </div>
+</section>
+    <section class="wrap" id="fatura">
+        <h2> A fatura antes da reserva.</h2>
+        <p class="s3">
+            Cada linha do que vais pagar, em tempo real, com o IVA já separado.
+        </p>
+    </section>
 </body>
 </html>
