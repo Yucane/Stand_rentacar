@@ -124,12 +124,10 @@ h1 i {
     color: var(--dourado);
     font-family: "Bodoni Moda", Georgia, serif;
     justify-content: center;
-    font-size: 17px auto;
 }
 .hr1{ border-bottom: 1px;}
 .hr2{border-bottom: 1px;}
 .s2{
-    font-size: 30px auto;
     justify-content: start ;
     color: var(--suave);
 }
@@ -146,43 +144,7 @@ h2{
     .s3{
     color: var(--suave);
 }
-.row{display:flex;
-    align-items:center;
-    gap:20px;
-    padding:20px 0;
-    border-top:1px solid var(--linha);
-}
-.row:last-child{border-bottom:1px solid var(--linha);}
-
-.foto{width:180px;
-    height:120px;
-    background:var(--painel);
-    object-fit:cover}
-
-
-.texto{flex:1;
-}
-.row h3{margin:0;
-    font-size:28px;
-    font-family:"Bodoni Moda",serif;
-    font-weight:500;}
-.tipo{margin:0;
-    color:var(--suave);}
-.lista{flex:1;margin:0;
-    color:var(--suave);
-    line-height:1.9;}
-
-.preco{text-align:right;
-}
-.valor{margin:0;
-    font-size:34px;
-    font-family:"Bodoni Moda",serif;
-}
-.ghost{background:transparent;
-    color:var(--color);
-    border:1px solid var(--linha);
-}
-titulo{margin:48px 0 16px;
+.titulo{margin:48px 0 16px;
     text-align:center;
     font:500 clamp(34px,5vw,56px)/1.15 "Bodoni Moda",serif ;
 }
@@ -226,14 +188,14 @@ titulo{margin:48px 0 16px;
     margin-top:32px
 }
 
-.mapa{flex:none;
+.mapa-roteiro{flex:none;
     width:320px;
     margin:0}
-.mapa img{display:block;
+.mapa-roteiro img{display:block;
     width:100%;
     height:auto;
     border:1px solid var(--linha)}
-.mapa figcaption{margin-top:8px;
+.mapa-roteiro figcaption{margin-top:8px;
     color:var(--suave);
     font-size:13px}
 
@@ -275,7 +237,7 @@ titulo{margin:48px 0 16px;
     .preco{flex:1;text-align:left}
 
     .roteiro-grid{flex-direction:column;gap:24px}
-    .mapa{width:100%;
+    .mapa-roteiro{width:100%;
         max-width:340px;
         margin:0 auto}
     .factos{flex-wrap:wrap;
