@@ -1,1 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatura | Atlântico</title>
+    <meta name="description" content="Pede a fatura antes da reserva: preenche o pedido e recebe-a pelo WhatsApp, com o IVA separado.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <a class="logo" href="../index.html">Atlântico</a>
+        <nav aria-label="Principal">
+            <a href="roteiro.html">Roteiro</a>
+            <a href="frota.html">Frota</a>
+            <a href="fatura.html" aria-current="page">Fatura</a>
+            <a href="regras.html">Regras</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="wrap" id="fatura">
+            <h1 class="titulo">A fatura antes da reserva.</h1>
+            <p class="s3">
+                Preenche o pedido e enviamos-te a fatura detalhada, com o IVA separado, pelo WhatsApp.
+            </p>
+
+            <form class="pedido" action="https://wa.me/351927102096" method="get" target="_blank">
+                <label for="modelo">Modelo do pedido (preenche os espaços)</label>
+                <textarea id="modelo" name="text" rows="11">PEDIDO DE FATURA - ATLÂNTICO
+Nome:
+O meu WhatsApp:
+Carro (Urbano, Executivo, Elétrico, Panorâmico, Família ou Cabrio):
+Dia de levantamento:
+Dia de devolução:
+Local de levantamento (aeroporto, hotel...):
+Extras (seguro, cadeira de bebé, Wi-Fi):
+Gostava de receber a fatura com o IVA separado.</textarea>
+                <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape wrap">
+        <p>Atlântico · Aluguer de automóveis em Portugal · Projecto de Tecnologias da Internet I, ISTEC</p>
+    </footer>
+</body>
+</html>
 
